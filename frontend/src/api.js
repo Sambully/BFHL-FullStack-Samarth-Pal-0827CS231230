@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_BASE = import.meta.env.VITE_API_URL || "https://bfhl-fullstack-samarth-pal-0827cs231230.onrender.com";
 
 const api = axios.create({
   baseURL: API_BASE,
